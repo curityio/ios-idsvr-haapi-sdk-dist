@@ -23,6 +23,8 @@ dependencies: [
 .product(name: "IdsvrHaapiSdk", package: "ios-idsvr-haapi-sdk-dist")
 ```
 
+In an Xcode project, add the package with **File > Add Package Dependencies**, using the rule **Up to Next Major Version** from 5.8.0.
+
 ### CocoaPods
 
 Add the pod to the `Podfile`, installed from a release tag of this repository:
@@ -38,4 +40,4 @@ end
 
 Replace `<version>` with a release tag from the [tags page](https://github.com/curityio/ios-idsvr-haapi-sdk-dist/tags), then run `pod install`. More documentation on using CocoaPods is found [here](https://cocoapods.org).
 
-The CocoaPods trunk stops at 5.8.0, so a pod declared without `:git` never installs a newer release. `pod outdated` does not report new releases either: update the tag by hand.
+The CocoaPods trunk stops at 5.8.0, so a pod declared without `:git` never installs a newer release. A tag pins one exact version, and `pod outdated` does not report new releases: update the tag by hand.
