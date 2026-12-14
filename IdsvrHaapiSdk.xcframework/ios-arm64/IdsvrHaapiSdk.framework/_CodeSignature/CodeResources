@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/IdsvrHaapiSdk-Swift.h</key>
 		<data>
-		SLgMtXJYFtF+JEEsbxqfU7tg1iM=
+		7RJVjGuKzI/syNlT7lx82RycRIg=
 		</data>
 		<key>Headers/IdsvrHaapiSdk.h</key>
 		<data>
@@ -14,27 +14,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		8PF5yaoQazGwcCS8qqYdfOLkoRg=
+		XDXRyoPIaTkJ6Dp5aon0AXp/HyM=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		/L8hRXW3K1AyN6vMTlkBKo0Ji+0=
+		Y0zoTIcMZcLdh+vCHIYNmy6dZYc=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		QAVPauH+TdFc+tGTRwwbJ0tvYOY=
+		bRfEiXzDSSqNDs+1mf3VEx/3cQ4=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		lIBEWux05HAmemhM/7m3OQsNvVY=
+		LaMrMcM2Ad2DdzT4XnPovK+yRPw=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		QAVPauH+TdFc+tGTRwwbJ0tvYOY=
+		bRfEiXzDSSqNDs+1mf3VEx/3cQ4=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		DXtEEmr7tW1HshxcltMH3sAeWRA=
+		S4w7XNgkL6/Xz0VyENCXXGVn4ZI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -47,7 +47,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eBBoABHsM0J2XtR2XJ8BJ9/hCnr37DrGR/J89ms7EBc=
+			ybsi3cQQdvqD26+/DXk5OBOgMmohCJCesGEVf6gwA54=
 			</data>
 		</dict>
 		<key>Headers/IdsvrHaapiSdk.h</key>
@@ -61,35 +61,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+WwQ5JnTFsTTOVdpEyayiGFNfWp7joQX1wZuYeSGG+w=
+			bbKHKkSG3A85OxeDtcWvuV9PvXsxKnCuhgyVC3ywj10=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nyVW4wfYXNLQAXcESp2QTXgyGPt/rIPONiyWw16Qr+E=
+			Apz4/6RTPYvQSVRVjCX974FyDK3gRLbE6qL7+SWRDGk=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WrJ0zlZ/T5vov1W5u1kgB+ztXupT+0KIOjydcUtske8=
+			CfOseVgim9/sXIYb11Hv4+5GcKtZrovTsjvSIM7ph5k=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nyVW4wfYXNLQAXcESp2QTXgyGPt/rIPONiyWw16Qr+E=
+			Apz4/6RTPYvQSVRVjCX974FyDK3gRLbE6qL7+SWRDGk=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r0bkPJd392w9HRFBBhxRmGX0/Jf1AL274hzP/Xgc90c=
+			8ZTHL/DOYDAFyMjSEIOjHCTpM6weytmnKFbmbhYq9Wo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

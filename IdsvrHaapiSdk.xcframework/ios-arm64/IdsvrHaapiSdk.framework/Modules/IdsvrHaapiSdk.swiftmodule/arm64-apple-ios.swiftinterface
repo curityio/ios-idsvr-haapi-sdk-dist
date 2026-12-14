@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-compiler-version: Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
 // swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 6 -O -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -module-name IdsvrHaapiSdk
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import Combine
 import CommonCrypto
 import Compression
@@ -206,6 +206,8 @@ public enum StorageBuilder {
 public enum HaapiModel {
   public enum ContentFactory {
     public static func metadata(templateArea: Swift::String?, viewName: Swift::String?) -> IdsvrHaapiSdk::Metadata?
+    public static func metadata(templateArea: Swift::String?, viewName: Swift::String?, viewData: IdsvrHaapiSdk::ViewData?) -> IdsvrHaapiSdk::Metadata?
+    public static func viewData(rawJsonString: Swift::String) -> IdsvrHaapiSdk::ViewData?
     public static func message(key: Swift::String?, literal: Swift::String) -> IdsvrHaapiSdk::Message
     public static func userMessage(text: IdsvrHaapiSdk::Message, classList: [Swift::String]) -> IdsvrHaapiSdk::UserMessage
   }
@@ -413,10 +415,22 @@ public struct RiskAssessmentConfiguration : Swift::Equatable, Swift::Sendable {
 @objc @_hasMissingDesignatedInitializers final public class Metadata : ObjectiveC::NSObject, Swift::Codable, Swift::Sendable {
   final public let templateArea: Swift::String?
   final public let viewName: Swift::String?
+  final public let viewData: IdsvrHaapiSdk::ViewData?
+  public init(from decoder: any Swift::Decoder) throws
+  final public func encode(to encoder: any Swift::Encoder) throws
   @objc override final public func isEqual(_ object: Any?) -> Swift::Bool
   @objc deinit
-  final public func encode(to encoder: any Swift::Encoder) throws
+}
+public struct ViewData : Swift::Codable, Swift::Equatable, Swift::Sendable {
+  public let messages: [Swift::String : Swift::String]
+  public let rawJsonString: Swift::String
+  public func string(forKey key: Swift::String) -> Swift::String?
+  public func bool(forKey key: Swift::String) -> Swift::Bool?
+  public func int(forKey key: Swift::String) -> Swift::Int?
+  public func double(forKey key: Swift::String) -> Swift::Double?
   public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
+  public static func == (lhs: IdsvrHaapiSdk::ViewData, rhs: IdsvrHaapiSdk::ViewData) -> Swift::Bool
 }
 @frozen public enum ProblemType : Swift::Codable, Swift::Equatable, Swift::Sendable {
   case authenticationFailedProblem
