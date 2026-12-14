@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/IdsvrHaapiSdk-Swift.h</key>
 		<data>
-		5ekMJBJrWfdvwihfHjy707YBpyM=
+		tR8Ru3rxUIBcrzGryUBTQbnudLE=
 		</data>
 		<key>Headers/IdsvrHaapiSdk.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Ll+05HzN6GVjZeEl1yJB1HhBaKU=
+		HP6whroNogmK18/5i+m+7+gHHV8=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		/L8hRXW3K1AyN6vMTlkBKo0Ji+0=
+		Y0zoTIcMZcLdh+vCHIYNmy6dZYc=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		3msJcX08E1xZ3I7H3BApWgZQHdc=
+		FcPRultqN49mDjqIWR0I2xNucwQ=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		KBt5t8noE/+wiz608WfMlfPNdj0=
+		tyfe8YVTAFZNU6u+vpp1pElXLXc=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		3msJcX08E1xZ3I7H3BApWgZQHdc=
+		FcPRultqN49mDjqIWR0I2xNucwQ=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		CU8GbfAmgOqmEeXrSxj2Gvct7qA=
+		nnk9ColhFt1EZ3yBZpWr1iN8MJg=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		/L8hRXW3K1AyN6vMTlkBKo0Ji+0=
+		Y0zoTIcMZcLdh+vCHIYNmy6dZYc=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		yyOvXk/R2oABTCfMgkicSwnTej8=
+		f4HWYz5kMFolCIvUS62ZnqgYA0M=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		++7ysnBCsnprBu37Y2Lk02T2FMg=
+		rTW1OwQpNuruZr88hEHp/TfbZ3E=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		yyOvXk/R2oABTCfMgkicSwnTej8=
+		f4HWYz5kMFolCIvUS62ZnqgYA0M=
 		</data>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Ip8qeSinNUbML7jXKyETaLj+EgU=
+		SsZXt+IXCXH+D9j4HhiHRn7+yBs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Uyzd3FI6Be8tP1qYB4FQgpB+e4DAjIHNmQfOaPHdDlo=
+			+CmpN02S/1F/oIHKeHfr6ESKVSJijV6YgARNB1yFfYY=
 			</data>
 		</dict>
 		<key>Headers/IdsvrHaapiSdk.h</key>
@@ -81,70 +81,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+WwQ5JnTFsTTOVdpEyayiGFNfWp7joQX1wZuYeSGG+w=
+			bbKHKkSG3A85OxeDtcWvuV9PvXsxKnCuhgyVC3ywj10=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AqASOzXdlmAz7zNQNmLWy44Ix0qK9kjoFnQ7C77QG4Y=
+			A1Iv8PG/sQRGPtXjwTqLiMIcUTNHfDkXSbQAebpjoXQ=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			D27/s1ahK++jKDIN2M4+reLGVBHZD3TWYpnsPX6mOUs=
+			MS3Yr11z4s5BP/q2PheyLNynouEm28sABFXI8TfUj4E=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AqASOzXdlmAz7zNQNmLWy44Ix0qK9kjoFnQ7C77QG4Y=
+			A1Iv8PG/sQRGPtXjwTqLiMIcUTNHfDkXSbQAebpjoXQ=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uBD7iQ2lQKp8f4zT+68uOLz3Qx2w71hzI1Gz9AZWj5c=
+			Q3URPsoZLQK+TKPTirxp8sXTPoqhSs0LWvvWHYEUhYw=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+WwQ5JnTFsTTOVdpEyayiGFNfWp7joQX1wZuYeSGG+w=
+			bbKHKkSG3A85OxeDtcWvuV9PvXsxKnCuhgyVC3ywj10=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			93tXuVAVncKFOCsh9xv+aYSvxHZRU8bskk41HArlj8Y=
+			G5eeKnu611NUH6zOL8M42RMQFykMVpaNF9JTMT3Sntg=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YOOiKhnh41N6GVbp2YjCrx9jjrcuclMe2QhBK5TWqF8=
+			RFRKBpXmEkqFNmq5ZawjBvtRONXLRn7w2ApdZ+CeRic=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			93tXuVAVncKFOCsh9xv+aYSvxHZRU8bskk41HArlj8Y=
+			G5eeKnu611NUH6zOL8M42RMQFykMVpaNF9JTMT3Sntg=
 			</data>
 		</dict>
 		<key>Modules/IdsvrHaapiSdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			upiSsnvYrVZFWoJG3D8MVLMcnv/IDg1ZcsTW0XQpWZ4=
+			e4YbTrW0jjeQvPH2Or5qdLd7tNPDmYNiFQ6JS72wj1Q=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

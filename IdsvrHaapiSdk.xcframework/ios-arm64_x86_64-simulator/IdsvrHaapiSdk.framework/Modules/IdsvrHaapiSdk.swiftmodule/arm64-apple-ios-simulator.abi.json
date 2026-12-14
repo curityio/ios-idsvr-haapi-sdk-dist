@@ -6742,6 +6742,116 @@
               },
               {
                 "kind": "Function",
+                "name": "metadata",
+                "printedName": "metadata(templateArea:viewName:viewData:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "IdsvrHaapiSdk.Metadata?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metadata",
+                        "printedName": "IdsvrHaapiSdk.Metadata",
+                        "usr": "c:@M@IdsvrHaapiSdk@objc(cs)Metadata"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "IdsvrHaapiSdk.ViewData?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ViewData",
+                        "printedName": "IdsvrHaapiSdk.ViewData",
+                        "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:13IdsvrHaapiSdk0B5ModelO14ContentFactoryO8metadata12templateArea8viewName0J4DataAA8MetadataCSgSSSg_AmA04ViewL0VSgtFZ",
+                "mangledName": "$s13IdsvrHaapiSdk0B5ModelO14ContentFactoryO8metadata12templateArea8viewName0J4DataAA8MetadataCSgSSSg_AmA04ViewL0VSgtFZ",
+                "moduleName": "IdsvrHaapiSdk",
+                "static": true,
+                "declAttributes": [
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
+                "name": "viewData",
+                "printedName": "viewData(rawJsonString:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "IdsvrHaapiSdk.ViewData?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ViewData",
+                        "printedName": "IdsvrHaapiSdk.ViewData",
+                        "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:13IdsvrHaapiSdk0B5ModelO14ContentFactoryO8viewData13rawJsonStringAA04ViewH0VSgSS_tFZ",
+                "mangledName": "$s13IdsvrHaapiSdk0B5ModelO14ContentFactoryO8viewData13rawJsonStringAA04ViewH0VSgSS_tFZ",
+                "moduleName": "IdsvrHaapiSdk",
+                "static": true,
+                "declAttributes": [
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Function",
                 "name": "message",
                 "printedName": "message(key:literal:)",
                 "children": [
@@ -18582,6 +18692,127 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "viewData",
+            "printedName": "viewData",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "IdsvrHaapiSdk.ViewData?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ViewData",
+                    "printedName": "IdsvrHaapiSdk.ViewData",
+                    "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13IdsvrHaapiSdk8MetadataC8viewDataAA04ViewF0VSgvp",
+            "mangledName": "$s13IdsvrHaapiSdk8MetadataC8viewDataAA04ViewF0VSgvp",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "IdsvrHaapiSdk.ViewData?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ViewData",
+                        "printedName": "IdsvrHaapiSdk.ViewData",
+                        "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13IdsvrHaapiSdk8MetadataC8viewDataAA04ViewF0VSgvg",
+                "mangledName": "$s13IdsvrHaapiSdk8MetadataC8viewDataAA04ViewF0VSgvg",
+                "moduleName": "IdsvrHaapiSdk",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Metadata",
+                "printedName": "IdsvrHaapiSdk.Metadata",
+                "usr": "c:@M@IdsvrHaapiSdk@objc(cs)Metadata"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13IdsvrHaapiSdk8MetadataC4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s13IdsvrHaapiSdk8MetadataC4fromACs7Decoder_p_tKcfc",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8MetadataC6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s13IdsvrHaapiSdk8MetadataC6encode2toys7Encoder_p_tKF",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Function",
             "name": "isEqual",
             "printedName": "isEqual(_:)",
@@ -18645,60 +18876,6 @@
               "Override"
             ],
             "init_kind": "Designated"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Metadata",
-                "printedName": "IdsvrHaapiSdk.Metadata",
-                "usr": "c:@M@IdsvrHaapiSdk@objc(cs)Metadata"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:13IdsvrHaapiSdk8MetadataC4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s13IdsvrHaapiSdk8MetadataC4fromACs7Decoder_p_tKcfc",
-            "moduleName": "IdsvrHaapiSdk",
-            "implicit": true,
-            "throwing": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "encode",
-            "printedName": "encode(to:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Encoder",
-                "printedName": "any Swift.Encoder",
-                "usr": "s:s7EncoderP"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:13IdsvrHaapiSdk8MetadataC6encode2toys7Encoder_p_tKF",
-            "mangledName": "$s13IdsvrHaapiSdk8MetadataC6encode2toys7Encoder_p_tKF",
-            "moduleName": "IdsvrHaapiSdk",
-            "implicit": true,
-            "declAttributes": [
-              "Final"
-            ],
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -18800,6 +18977,435 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "IdsvrHaapiSdk",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ViewData",
+        "printedName": "ViewData",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "messages",
+            "printedName": "messages",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV8messagesSDyS2SGvp",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV8messagesSDyS2SGvp",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13IdsvrHaapiSdk8ViewDataV8messagesSDyS2SGvg",
+                "mangledName": "$s13IdsvrHaapiSdk8ViewDataV8messagesSDyS2SGvg",
+                "moduleName": "IdsvrHaapiSdk",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "rawJsonString",
+            "printedName": "rawJsonString",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV13rawJsonStringSSvp",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV13rawJsonStringSSvp",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13IdsvrHaapiSdk8ViewDataV13rawJsonStringSSvg",
+                "mangledName": "$s13IdsvrHaapiSdk8ViewDataV13rawJsonStringSSvg",
+                "moduleName": "IdsvrHaapiSdk",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "string",
+            "printedName": "string(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV6string6forKeySSSgSS_tF",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV6string6forKeySSSgSS_tF",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "bool",
+            "printedName": "bool(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV4bool6forKeySbSgSS_tF",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV4bool6forKeySbSgSS_tF",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "int",
+            "printedName": "int(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV3int6forKeySiSgSS_tF",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV3int6forKeySiSgSS_tF",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "double",
+            "printedName": "double(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Double?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV6double6forKeySdSgSS_tF",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV6double6forKeySdSgSS_tF",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ViewData",
+                "printedName": "IdsvrHaapiSdk.ViewData",
+                "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV6encode2toys7Encoder_p_tKF",
+            "moduleName": "IdsvrHaapiSdk",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ViewData",
+                "printedName": "IdsvrHaapiSdk.ViewData",
+                "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ViewData",
+                "printedName": "IdsvrHaapiSdk.ViewData",
+                "usr": "s:13IdsvrHaapiSdk8ViewDataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13IdsvrHaapiSdk8ViewDataV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s13IdsvrHaapiSdk8ViewDataV2eeoiySbAC_ACtFZ",
+            "moduleName": "IdsvrHaapiSdk",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:13IdsvrHaapiSdk8ViewDataV",
+        "mangledName": "$s13IdsvrHaapiSdk8ViewDataV",
+        "moduleName": "IdsvrHaapiSdk",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -67270,2135 +67876,2163 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/InternalTestUtility.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/InternalTestUtility.swift",
       "kind": "BooleanLiteral",
       "offset": 789,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SequentialQueue.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SequentialQueue.swift",
       "kind": "BooleanLiteral",
       "offset": 440,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/HTTPURLResponseContent.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/HTTPURLResponseContent.swift",
       "kind": "Dictionary",
       "offset": 1033,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 2521,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 6612,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 9883,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 15330,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 18537,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 23681,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 26184,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 27925,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 32245,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
       "kind": "IntegerLiteral",
       "offset": 8548,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
       "kind": "IntegerLiteral",
       "offset": 8567,
       "length": 5,
       "value": "3600"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
       "kind": "StringLiteral",
       "offset": 8709,
       "length": 31,
       "value": "\"IDSVR_HAAPI_ATTESTATION_LIMIT\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AttestationStorage.swift",
       "kind": "StringLiteral",
       "offset": 9801,
       "length": 36,
       "value": "\"IdsvrHaapiDriver-AttestationBudget\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerTracker.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerTracker.swift",
       "kind": "StringLiteral",
       "offset": 726,
       "length": 36,
       "value": "\"thread_safe_token_managers_by_name\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/SymmetricKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/SymmetricKeys.swift",
       "kind": "Dictionary",
       "offset": 2712,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/SymmetricKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/SymmetricKeys.swift",
       "kind": "Dictionary",
       "offset": 3533,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/InMemoryStorageForTesting.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/InMemoryStorageForTesting.swift",
       "kind": "Dictionary",
       "offset": 529,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 2059,
       "length": 8,
       "value": "\"RSA1_5\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 2159,
       "length": 10,
       "value": "\"RSA-OAEP\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 2268,
       "length": 14,
       "value": "\"RSA-OAEP-256\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 2687,
       "length": 5,
       "value": "\"dir\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 2955,
       "length": 15,
       "value": "\"A256CBC-HS512\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 3053,
       "length": 15,
       "value": "\"A128CBC-HS256\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 3146,
       "length": 9,
       "value": "\"A256GCM\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 3233,
       "length": 9,
       "value": "\"A128GCM\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 4073,
       "length": 5,
       "value": "\"DEF\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Algorithms.swift",
       "kind": "StringLiteral",
       "offset": 4095,
       "length": 6,
       "value": "\"NONE\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWEHeader.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWEHeader.swift",
       "kind": "StringLiteral",
       "offset": 1123,
       "length": 39,
       "value": "\"header parameters are invalid json...\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWEHeader.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWEHeader.swift",
       "kind": "Array",
       "offset": 1531,
       "length": 14,
       "value": "[\"alg\", \"enc\"]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
       "kind": "StringLiteral",
       "offset": 3722,
       "length": 59,
       "value": "\"Cannot retreive JWK thumbprint. \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
       "kind": "StringLiteral",
       "offset": 3780,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
       "kind": "StringLiteral",
       "offset": 3802,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Dpop.swift",
       "kind": "BooleanLiteral",
       "offset": 6412,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
       "kind": "Dictionary",
       "offset": 5120,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
       "kind": "Dictionary",
       "offset": 6026,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
       "kind": "Dictionary",
       "offset": 9832,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/RSAKeys.swift",
       "kind": "Dictionary",
       "offset": 10868,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/CryptoKeyPair.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/CryptoKeyPair.swift",
       "kind": "IntegerLiteral",
       "offset": 8627,
       "length": 3,
       "value": "256"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ThreadSafeWrapper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ThreadSafeWrapper.swift",
       "kind": "StringLiteral",
       "offset": 444,
       "length": 55,
       "value": "\"se.curity.identityserver.haapi.ios.threadsafe_wrapper\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 10609,
+      "offset": 10759,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
       "kind": "FloatLiteral",
-      "offset": 10789,
+      "offset": 10939,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 15988,
+      "offset": 16138,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
       "kind": "FloatLiteral",
-      "offset": 16168,
+      "offset": 16318,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 21602,
+      "offset": 21752,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 21637,
+      "offset": 21787,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/Problem.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/Problem.swift",
       "kind": "Array",
       "offset": 665,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/Problem.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/Problem.swift",
       "kind": "Array",
       "offset": 694,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 3584,
       "length": 43,
       "value": "\"A DPoP should not be provided when using \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 3642,
       "length": 97,
       "value": "\"UnboundedTokenConfiguration. Either do not provided DPoP or change to BoundedTokenConfiguration\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 3805,
       "length": 69,
       "value": "\"Configuration for token bound requires Dpop but it is not present. \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 3889,
       "length": 78,
       "value": "\"The refresh_token may be invalid or the DPoP was removed due to a revocation\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 4014,
       "length": 36,
       "value": "\"The revokeEndpointURL must be set.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 4254,
       "length": 27,
       "value": "\"Dpop could not be loaded.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
       "offset": 4492,
       "length": 47,
       "value": "\"Invalid representation for the token response\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 34947,
+      "offset": 36390,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
-      "offset": 53511,
+      "offset": 54954,
       "length": 14,
       "value": "\"access_token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
-      "offset": 53550,
+      "offset": 54993,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthTokenManager.swift",
       "kind": "StringLiteral",
-      "offset": 53596,
+      "offset": 55039,
       "length": 17,
       "value": "\"token_type_hint\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWK.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWK.swift",
       "kind": "StringLiteral",
       "offset": 1587,
       "length": 5,
       "value": "\"RSA\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWK.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWK.swift",
       "kind": "StringLiteral",
       "offset": 1608,
       "length": 5,
       "value": "\"oct\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWK.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWK.swift",
       "kind": "StringLiteral",
       "offset": 1628,
       "length": 4,
       "value": "\"EC\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2506,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2541,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2578,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2612,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2652,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2700,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2738,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Deserializer.swift",
       "kind": "IntegerLiteral",
       "offset": 2783,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/CryptoHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/CryptoHelper.swift",
       "kind": "IntegerLiteral",
       "offset": 10605,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ViewData.swift",
+      "kind": "StringLiteral",
+      "offset": 3380,
+      "length": 19,
+      "value": "\"metadata.viewData\""
+    },
+    {
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ViewData.swift",
+      "kind": "StringLiteral",
+      "offset": 3871,
+      "length": 10,
+      "value": "\"messages\""
+    },
+    {
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ViewData.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7697,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1268,
       "length": 50,
       "value": "\"https:\/\/curity.se\/problems\/authentication-failed\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1360,
       "length": 42,
       "value": "\"https:\/\/curity.se\/problems\/invalid-input\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1452,
       "length": 50,
       "value": "\"https:\/\/curity.se\/problems\/incorrect-credentials\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1558,
       "length": 57,
       "value": "\"https:\/\/curity.se\/problems\/error-authorization-response\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1655,
       "length": 39,
       "value": "\"https:\/\/curity.se\/problems\/unexpected\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1739,
       "length": 46,
       "value": "\"https:\/\/curity.se\/problems\/too-many-attempts\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1826,
       "length": 47,
       "value": "\"https:\/\/curity.se\/problems\/generic-user-error\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/ProblemType.swift",
       "kind": "StringLiteral",
       "offset": 1932,
       "length": 70,
       "value": "\"https:\/\/curity.se\/problems\/mismatch-between-session-and-access-token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 4379,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 7671,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 8913,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 10302,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 11207,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 12454,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManager.swift",
       "kind": "BooleanLiteral",
       "offset": 13130,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8307,
       "length": 5,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8362,
       "length": 5,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8432,
       "length": 5,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8502,
       "length": 5,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8572,
       "length": 5,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8621,
       "length": 5,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8670,
       "length": 5,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 8719,
       "length": 5,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 11244,
       "length": 5,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
       "kind": "IntegerLiteral",
       "offset": 11286,
       "length": 5,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/ClientAuthenticationMethod.swift",
+      "kind": "Array",
+      "offset": 13008,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
       "kind": "StringLiteral",
       "offset": 1907,
       "length": 24,
       "value": "\"haapi_redirect_refused\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
       "kind": "StringLiteral",
       "offset": 2067,
       "length": 37,
       "value": "\"Refused to follow an HTTP redirect.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
       "kind": "StringLiteral",
       "offset": 3386,
       "length": 74,
       "value": "\"The server answered with an HTTP redirect, which the SDK never follows. \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiRedirectRefusal.swift",
       "kind": "StringLiteral",
       "offset": 3471,
       "length": 59,
       "value": "\"Check the identity server or reverse-proxy configuration.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiAttestationLimitRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiAttestationLimitRefusal.swift",
       "kind": "StringLiteral",
       "offset": 2538,
       "length": 21,
       "value": "\"attestation_limited\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
       "kind": "StringLiteral",
       "offset": 1633,
       "length": 20,
       "value": "\"insecure_transport\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
       "kind": "StringLiteral",
       "offset": 1789,
       "length": 74,
       "value": "\"Refused to send a request to a non-https URL: mutual TLS requires https.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
       "kind": "StringLiteral",
       "offset": 1976,
       "length": 61,
       "value": "\"Mutual TLS is configured, so every endpoint must be https. \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureTransportRefusal.swift",
       "kind": "StringLiteral",
       "offset": 2048,
       "length": 37,
       "value": "\"Check the configured endpoint URLs.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
       "kind": "BooleanLiteral",
       "offset": 1798,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
       "kind": "StringLiteral",
       "offset": 2688,
       "length": 30,
       "value": "\"insecure_haapi_configuration\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
       "kind": "StringLiteral",
       "offset": 2831,
       "length": 88,
       "value": "\"HAAPI traffic carries credentials and device attestation, so the identity server must \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
       "kind": "StringLiteral",
       "offset": 2930,
       "length": 26,
       "value": "\"be addressed over https.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiInsecureConfigurationRefusal.swift",
       "kind": "BooleanLiteral",
       "offset": 4083,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 741,
       "length": 20,
       "value": "\"attestation_string\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 783,
       "length": 8,
       "value": "\"key_id\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 811,
       "length": 5,
       "value": "\"jkt\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 838,
       "length": 7,
       "value": "\"state\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 2862,
       "length": 28,
       "value": "\"urn:se:curity:scopes:haapi\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 2911,
       "length": 20,
       "value": "\"client_credentials\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 2962,
       "length": 34,
       "value": "\"urn:se:curity:attestation:client\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 4278,
       "length": 14,
       "value": "\"access_token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 4318,
       "length": 12,
       "value": "\"expires_in\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 5216,
       "length": 16,
       "value": "\"use_dpop_nonce\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 5263,
       "length": 26,
       "value": "\"error=\"use_dpop_nonce\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 5336,
       "length": 40,
       "value": "\"provided-attestation-state-is-invalid:\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 5401,
       "length": 15,
       "value": "\"invalid_grant\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 5443,
       "length": 17,
       "value": "\"invalid_request\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Models.swift",
       "kind": "StringLiteral",
       "offset": 5489,
       "length": 26,
       "value": "\"Missing DPoP Proof Token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
       "kind": "IntegerLiteral",
       "offset": 533,
       "length": 7,
       "value": "-25308"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
       "kind": "StringLiteral",
       "offset": 1620,
       "length": 6,
       "value": "\"accc\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
       "kind": "Array",
       "offset": 2265,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
       "kind": "Array",
       "offset": 3009,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/KeychainHelper.swift",
       "kind": "Array",
       "offset": 3526,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
       "kind": "StringLiteral",
       "offset": 371,
       "length": 7,
       "value": "\"*****\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
       "kind": "StringLiteral",
       "offset": 409,
       "length": 51,
       "value": "\"********** SENSITIVE VALUE IS UNMASKED **********\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
       "kind": "StringLiteral",
       "offset": 491,
       "length": 97,
       "value": "\"********** HaapiLogger.isSensitiveValueMasked must be set to true in `release` mode. **********\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
       "kind": "StringLiteral",
       "offset": 674,
       "length": 36,
       "value": "\"se.curity.identityserver.haapi.ios\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
       "kind": "StringLiteral",
       "offset": 722,
       "length": 11,
       "value": "\"UNSECURED\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Masking.swift",
       "kind": "StringLiteral",
       "offset": 5253,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 1740,
       "length": 15,
       "value": "\"device-option\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 1832,
       "length": 21,
       "value": "\"continue-auto-login\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 1884,
       "length": 17,
       "value": "\"device-selector\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 1961,
       "length": 24,
       "value": "\"authenticator-selector\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 2021,
       "length": 22,
       "value": "\"select-authenticator\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 2112,
       "length": 20,
       "value": "\"bankid-same-device\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 2166,
       "length": 21,
       "value": "\"bankid-other-device\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 2217,
       "length": 16,
       "value": "\"password-reset\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 2267,
       "length": 21,
       "value": "\"account-id-recovery\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionKind.swift",
       "kind": "StringLiteral",
       "offset": 2317,
       "length": 15,
       "value": "\"user-register\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiManager.swift",
       "kind": "BooleanLiteral",
       "offset": 2251,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiManager.swift",
       "kind": "BooleanLiteral",
       "offset": 2508,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
       "kind": "StringLiteral",
       "offset": 2171,
       "length": 16,
       "value": "\"non_haapi_link\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
       "kind": "StringLiteral",
       "offset": 2423,
       "length": 24,
       "value": "\"haapi_redirect_refused\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
       "kind": "StringLiteral",
       "offset": 2884,
       "length": 20,
       "value": "\"insecure_transport\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
       "kind": "StringLiteral",
       "offset": 3104,
       "length": 22,
       "value": "\"foreign_haapi_target\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
       "kind": "StringLiteral",
       "offset": 3487,
       "length": 30,
       "value": "\"insecure_haapi_configuration\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiErrorCode.swift",
       "kind": "StringLiteral",
       "offset": 3771,
       "length": 21,
       "value": "\"attestation_limited\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/LinkKind.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/LinkKind.swift",
       "kind": "Array",
       "offset": 467,
       "length": 38,
       "value": "[\"download\", \"authorization-response\"]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Mtls.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Mtls.swift",
       "kind": "BooleanLiteral",
       "offset": 10031,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Mtls.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Mtls.swift",
       "kind": "BooleanLiteral",
       "offset": 10461,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1115,
       "length": 5,
       "value": "\"kty\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1139,
       "length": 5,
       "value": "\"use\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1170,
       "length": 9,
       "value": "\"key_ops\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1201,
       "length": 5,
       "value": "\"alg\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1232,
       "length": 5,
       "value": "\"kid\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1257,
       "length": 5,
       "value": "\"x5u\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1295,
       "length": 5,
       "value": "\"x5c\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1342,
       "length": 5,
       "value": "\"x5t\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1391,
       "length": 10,
       "value": "\"x5t#S256\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1716,
       "length": 3,
       "value": "\"n\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1740,
       "length": 3,
       "value": "\"e\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1771,
       "length": 3,
       "value": "\"d\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 1988,
       "length": 3,
       "value": "\"k\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 2186,
       "length": 5,
       "value": "\"crv\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 2205,
       "length": 3,
       "value": "\"x\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 2222,
       "length": 3,
       "value": "\"y\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWKParameters.swift",
       "kind": "StringLiteral",
       "offset": 2248,
       "length": 3,
       "value": "\"d\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthAuthorizationParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthAuthorizationParameters.swift",
       "kind": "Array",
       "offset": 1535,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthAuthorizationParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthAuthorizationParameters.swift",
       "kind": "Array",
       "offset": 1615,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthAuthorizationParameters.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/OAuthAuthorizationParameters.swift",
       "kind": "Dictionary",
       "offset": 1678,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 9692,
       "length": 49,
       "value": "\"It is not a valid PEM file. It should contain: \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 9764,
       "length": 73,
       "value": "\"`-----BEGIN RSA PRIVATE KEY-----` & `-----END RSA PRIVATE KEY-----` OR \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 9860,
       "length": 65,
       "value": "\"`-----BEGIN PRIVATE KEY-----` & `-----END PRIVATE KEY-----` OR \""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 9948,
       "length": 61,
       "value": "\"`-----BEGIN CERTIFICATE-----` & `-----END CERTIFICATE-----`\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10530,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10610,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10652,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10664,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10706,
       "length": 4,
       "value": "\"\r\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10718,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RSAHelper.swift",
       "kind": "StringLiteral",
       "offset": 10909,
       "length": 65,
       "value": "\"The PEM file may not be valid because it cannot base64 encoded.\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
       "kind": "Array",
       "offset": 397,
       "length": 162,
       "value": "[0x30, 0x82, 0x01, 0x22, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x01, 0x0f, 0x00]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
       "kind": "Array",
       "offset": 602,
       "length": 162,
       "value": "[0x30, 0x82, 0x02, 0x22, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x02, 0x0f, 0x00]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
       "kind": "Array",
       "offset": 812,
       "length": 166,
       "value": "[0x30, 0x59, 0x30, 0x13, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01, 0x06, 0x08, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x03, 0x01, 0x07, 0x03, 0x42, 0x00]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
       "kind": "Array",
       "offset": 1026,
       "length": 152,
       "value": "[0x30, 0x76, 0x30, 0x10, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01, 0x06, 0x05, 0x2b, 0x81, 0x04, 0x00, 0x22, 0x03, 0x62, 0x00]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
       "kind": "Array",
       "offset": 1221,
       "length": 162,
       "value": "[0x30, 0x82, 0x01, 0xa2, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x01, 0x8f, 0x00]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/SecKey+PublicKeyHash.swift",
       "kind": "Array",
       "offset": 1431,
       "length": 164,
       "value": "[0x30, 0x81, 0x9b, 0x30, 0x10, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01, 0x06, 0x05, 0x2b, 0x81, 0x04, 0x00, 0x23, 0x03, 0x81, 0x86, 0x00]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 377,
       "length": 5,
       "value": "\"GET\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 399,
       "length": 6,
       "value": "\"POST\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 424,
       "length": 8,
       "value": "\"DELETE\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 450,
       "length": 7,
       "value": "\"PATCH\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 473,
       "length": 5,
       "value": "\"PUT\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 523,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/URLRequest+Methods.swift",
       "kind": "StringLiteral",
       "offset": 564,
       "length": 35,
       "value": "\"application\/x-www-form-urlencoded\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1121,
       "length": 21,
       "value": "\"authentication-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1180,
       "length": 18,
       "value": "\"redirection-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1237,
       "length": 19,
       "value": "\"registration-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1290,
       "length": 14,
       "value": "\"polling-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1343,
       "length": 20,
       "value": "\"continue-same-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1412,
       "length": 30,
       "value": "\"oauth-authorization-response\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1478,
       "length": 16,
       "value": "\"consentor-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/RepresentationType.swift",
       "kind": "StringLiteral",
       "offset": 1532,
       "length": 19,
       "value": "\"user-consent-step\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWSHeader.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/JWSHeader.swift",
       "kind": "Array",
       "offset": 1457,
       "length": 7,
       "value": "[\"alg\"]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DpopStorage.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DpopStorage.swift",
       "kind": "BooleanLiteral",
       "offset": 935,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DpopStorage.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DpopStorage.swift",
       "kind": "StringLiteral",
       "offset": 1477,
       "length": 17,
       "value": "\"haapi-dpop-key-\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RiskAssessmentManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RiskAssessmentManager.swift",
       "kind": "StringLiteral",
       "offset": 411,
       "length": 23,
       "value": "\"haapi+client+info+jwt\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/RiskAssessmentManager.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/RiskAssessmentManager.swift",
       "kind": "StringLiteral",
       "offset": 472,
       "length": 46,
       "value": "\"IdsvrHaapiDriver-DeviceInfo-deviceIdentifier\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1204,
       "length": 8,
       "value": "\"Accept\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1298,
       "length": 15,
       "value": "\"Authorization\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1396,
       "length": 14,
       "value": "\"Content-Type\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1478,
       "length": 6,
       "value": "\"DPoP\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1568,
       "length": 12,
       "value": "\"Session-Id\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1671,
       "length": 16,
       "value": "\"Set-Session-Id\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1766,
       "length": 12,
       "value": "\"dpop-nonce\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1870,
       "length": 18,
       "value": "\"Www-Authenticate\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1970,
       "length": 13,
       "value": "\"Client-Info\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2328,
       "length": 27,
       "value": "\"application\/vnd.auth+json\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2407,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2508,
       "length": 35,
       "value": "\"application\/x-www-form-urlencoded\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 2064,
       "length": 14,
       "value": "\"access_token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 2104,
       "length": 12,
       "value": "\"token_type\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 2161,
       "length": 12,
       "value": "\"expires_in\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 2202,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 2241,
       "length": 10,
       "value": "\"id_token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 4731,
       "length": 19,
       "value": "\"error_description\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 4775,
       "length": 11,
       "value": "\"error_uri\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 5250,
       "length": 7,
       "value": "\"error\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 5278,
       "length": 19,
       "value": "\"error_description\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Oauth\/AccessTokens.swift",
       "kind": "StringLiteral",
       "offset": 5329,
       "length": 11,
       "value": "\"error_uri\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 1875,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 2959,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 4448,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 6006,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 7622,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 8484,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Factory\/HaapiModel+FormField.swift",
       "kind": "BooleanLiteral",
       "offset": 9083,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "StringLiteral",
       "offset": 1592,
       "length": 7,
       "value": "\"P-256\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "StringLiteral",
       "offset": 1616,
       "length": 7,
       "value": "\"P-384\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "StringLiteral",
       "offset": 1640,
       "length": 7,
       "value": "\"P-521\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "IntegerLiteral",
       "offset": 3668,
       "length": 4,
       "value": "0x02"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "IntegerLiteral",
       "offset": 3699,
       "length": 4,
       "value": "0x03"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "IntegerLiteral",
       "offset": 3728,
       "length": 4,
       "value": "0x04"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "IntegerLiteral",
       "offset": 3774,
       "length": 4,
       "value": "0x06"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/CryptoImplementation\/EC.swift",
       "kind": "IntegerLiteral",
       "offset": 3801,
       "length": 4,
       "value": "0x07"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 10388,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 10422,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 18662,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 22045,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 22084,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 28960,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "Array",
       "offset": 29039,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "StringLiteral",
       "offset": 51030,
       "length": 12,
       "value": "\"public-key\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "StringLiteral",
       "offset": 57968,
       "length": 12,
       "value": "\"credential\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Steps.swift",
       "kind": "StringLiteral",
       "offset": 62207,
       "length": 12,
       "value": "\"public-key\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/Serializer.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/Serializer.swift",
       "kind": "Array",
       "offset": 1602,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
       "kind": "StringLiteral",
       "offset": 1022,
       "length": 23,
       "value": "\"external-browser-flow\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
       "kind": "StringLiteral",
       "offset": 1068,
       "length": 8,
       "value": "\"bankid\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
       "kind": "StringLiteral",
       "offset": 1112,
       "length": 23,
       "value": "\"encap-auto-activation\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
       "kind": "StringLiteral",
       "offset": 1172,
       "length": 23,
       "value": "\"webauthn-registration\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ClientOperationName.swift",
       "kind": "StringLiteral",
       "offset": 1234,
       "length": 25,
       "value": "\"webauthn-authentication\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AuthenticationMethod.swift",
       "kind": "Array",
       "offset": 3175,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AuthenticationMethod.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AuthenticationMethod.swift",
       "kind": "Array",
-      "offset": 11594,
+      "offset": 13456,
       "length": 11,
       "value": "[30, 14, 7]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/TokenBoundConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/TokenBoundConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 987,
       "length": 13,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/TokenBoundConfiguration.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/TokenBoundConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 1063,
       "length": 8,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/TestUtils\/TestUtilsHaapiAccessorBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/TestUtils\/TestUtilsHaapiAccessorBuilder.swift",
       "kind": "StringLiteral",
       "offset": 1040,
       "length": 31,
       "value": "\"FailureAttestationManagerMock\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/IdsvrHaapiSdkTestUtils.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/IdsvrHaapiSdkTestUtils.swift",
       "kind": "BooleanLiteral",
       "offset": 1242,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/AuthorizationProblem.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/AuthorizationProblem.swift",
       "kind": "StringLiteral",
       "offset": 2468,
       "length": 19,
       "value": "\"error_description\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/InvalidInputProblem.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Problems\/InvalidInputProblem.swift",
       "kind": "StringLiteral",
       "offset": 4533,
       "length": 19,
       "value": "\"error_description\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
       "kind": "Dictionary",
       "offset": 5404,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
       "kind": "Dictionary",
       "offset": 6367,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
       "kind": "Dictionary",
       "offset": 10618,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/ECKeys.swift",
       "kind": "Dictionary",
       "offset": 11837,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/libraries\/JOSESwift\/JOSESwift\/Sources\/ASN1DERParsing.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/libraries\/JOSESwift\/JOSESwift\/Sources\/ASN1DERParsing.swift",
       "kind": "IntegerLiteral",
       "offset": 8780,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
       "kind": "IntegerLiteral",
       "offset": 2473,
       "length": 5,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
       "kind": "BooleanLiteral",
       "offset": 11598,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
       "kind": "BooleanLiteral",
       "offset": 13957,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
       "kind": "BooleanLiteral",
-      "offset": 16612,
+      "offset": 17068,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/HaapiAccessorBuilder.swift",
       "kind": "BooleanLiteral",
-      "offset": 34842,
+      "offset": 35167,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRRepository.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRRepository.swift",
       "kind": "StringLiteral",
       "offset": 944,
       "length": 39,
       "value": "\"registration for the DCR access token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRRepository.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRRepository.swift",
       "kind": "StringLiteral",
-      "offset": 5679,
+      "offset": 6557,
       "length": 11,
       "value": "\"client_id\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRRepository.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRRepository.swift",
       "kind": "StringLiteral",
-      "offset": 5717,
+      "offset": 6595,
       "length": 15,
       "value": "\"client_secret\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRClient.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Internal\/DCR\/DCRClient.swift",
       "kind": "StringLiteral",
       "offset": 877,
       "length": 18,
       "value": "\"DCR access token\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 2644,
       "length": 11,
       "value": "\"expiresOn\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 2683,
       "length": 7,
       "value": "\"value\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 3676,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 4067,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 6056,
       "length": 13,
       "value": "\"accessToken\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 6096,
       "length": 6,
       "value": "\"dpop\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/AccessToken.swift",
       "kind": "StringLiteral",
       "offset": 6134,
       "length": 11,
       "value": "\"dpopNonce\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionTemplate.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiSdk\/Source\/Models\/Actions\/ActionTemplate.swift",
       "kind": "StringLiteral",
       "offset": 805,
       "length": 18,
       "value": "\"client-operation\""
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
       "kind": "IntegerLiteral",
       "offset": 1132,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
       "kind": "BooleanLiteral",
       "offset": 1219,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
       "kind": "IntegerLiteral",
       "offset": 1264,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
       "kind": "IntegerLiteral",
       "offset": 12910,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
       "kind": "IntegerLiteral",
       "offset": 12975,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.8\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
+      "filePath": "\/Users\/curity\/build\/jenkins-agent\/workspace\/ios-cat_version_5.9\/frameworks\/IdsvrHaapiDriver\/Source\/HaapiTokenManagerBuilder.swift",
       "kind": "BooleanLiteral",
       "offset": 13020,
       "length": 4,
